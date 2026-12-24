@@ -35,7 +35,7 @@ export const education = [
 
 export const experience = [
   {
-    period: '2026 to Nov 2026',
+    period: 'Oct 2026 to Nov 2026',
     title: 'Research Assistant',
     place: 'AI Center, Chang Gung University',
     detail: 'Fine-tuned Qwen language models for AI Center research projects, ran and monitored GPU training jobs, and documented results for the team.',
@@ -65,7 +65,7 @@ export const extras = {
 export const research = {
   title: 'Fine-tuning Qwen Large Language Models',
   lab: 'AI Center, Chang Gung University',
-  period: '2026 to Nov 2026',
+  period: 'Oct 2026 to Nov 2026',
   role: 'Research Assistant',
   // Add specifics you are allowed to share: task/domain, model size, dataset, method (LoRA, full FT), results.
   summary:
