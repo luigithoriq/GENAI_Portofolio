@@ -96,22 +96,6 @@ export const projectGroups: {
     term: 'Semester 2, Fall 2026',
     items: [
       {
-        title: 'Diabetic Retinopathy Grading',
-        subtitle: 'IDRiD 2026 class competition, 6th of 11 teams',
-        context: 'Team project, Deep Learning Architecture',
-        description:
-          'Our team graded retinal photographs into five severity levels with ImageNet-pretrained CNNs. We compared backbones with 5-fold cross-validation on 413 labelled images. The final EfficientNetV2-S entry reached 73.8% accuracy on the hidden test set. The course baseline, a CNN trained from scratch, scored 54.8% on the validation split.',
-        tools: ['PyTorch', 'timm', 'EfficientNetV2', 'ConvNeXt'],
-      },
-      {
-        title: 'Chinese Handwriting Recognition',
-        subtitle: 'A CNN for 4,803 character classes',
-        context: 'Individual coursework, Deep Learning Architecture',
-        description:
-          'I built the data pipeline and a four-block CNN for 50×50 handwritten characters, after a small MNIST-style network reached only 6.7% on the same task. The larger model reached 97.7% test accuracy, with DenseNet-121 (95.5%) and ResNet-18 (95.2%) trained for fewer epochs as reference points.',
-        tools: ['PyTorch', 'CNN', 'Data augmentation'],
-      },
-      {
         title: 'Video Generation with Latent Diffusion',
         subtitle: 'Paper review and Stable Video Diffusion experiment',
         context: 'Individual presentation, Technical Literature Survey',
@@ -127,15 +111,6 @@ export const projectGroups: {
         description:
           'A drawing app that will turn a doodle and a short description into an image that follows the sketch, running on a local GPU. I am responsible for the model pipeline, which combines SDXL with ControlNet.',
         tools: ['SDXL', 'ControlNet', 'LCM-LoRA', 'Python'],
-      },
-      {
-        title: 'Scene Graph to Image',
-        subtitle: 'Which graph encoder places objects best?',
-        context: 'Course project, Graph Mining and Learning',
-        status: 'Proposal',
-        description:
-          'A proposal to compare five encoders, from a plain MLP to relation-aware graph networks, on predicting where each object in a scene should go. A frozen image model then draws the picture from that layout.',
-        tools: ['Graph neural networks', 'R-GCN', 'GAT', 'GLIGEN'],
       },
     ],
   },
@@ -158,14 +133,6 @@ export const projectGroups: {
           'A web app and Chrome extension that read interface text, including text in screenshots, and flag seven kinds of manipulative wording. It scored 93.7% accuracy and 0.76 macro F1 on held-out pages. The rarest categories have too few examples to be reliable yet.',
         tools: ['TF-IDF', 'Logistic regression', 'Tesseract OCR', 'Chrome extension'],
         link: 'https://huggingface.co/spaces/zozozo1/fintechdarkpatterns',
-      },
-      {
-        title: 'When Signed Tokens Still Fail',
-        subtitle: 'JWT authorization bypass through weak claim checks',
-        context: 'Team project, Cybersecurity',
-        description:
-          'A small demo of how a correctly signed login token can still be accepted by the wrong service, modelled on the published jwt-go vulnerability CVE-2020-26160, together with the stricter check that fixes it.',
-        tools: ['JWT', 'Python', 'Access control'],
       },
     ],
   },
