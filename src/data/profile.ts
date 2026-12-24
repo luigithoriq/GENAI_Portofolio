@@ -19,7 +19,7 @@ export const profile = {
 
 export const education = [
   {
-    period: '2026 to present',
+    period: 'Feb 2026 to present',
     title: 'Master of Science in Artificial Intelligence',
     place: 'Chang Gung University, Taoyuan, Taiwan',
     detail:
