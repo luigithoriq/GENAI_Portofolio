@@ -1,5 +1,5 @@
 ---
-import { projects } from '../data/profile';
+import { projectGroups } from '../data/profile';
 ---
 
 <section id="projects" class="section" aria-labelledby="projects-title">
@@ -7,27 +7,44 @@ import { projects } from '../data/profile';
 
   <div class="list">
     {
-      projects.map((p) => (
-        <article class="project panel">
-          <p class="meta">{p.context}</p>
-          <h3>{p.title}</h3>
-          <p class="subtitle">{p.subtitle}</p>
-          <p>{p.description}</p>
-          <ul class="tags" aria-label="Tools">
-            {p.tools.map((t) => <li>{t}</li>)}
-          </ul>
-          {p.link && (
-            <p class="more">
-              <a href={p.link} target="_blank" rel="noopener">View {p.title}</a>
-            </p>
-          )}
-        </article>
+      projectGroups.map((g) => (
+        <div class="term">
+          <h2>{g.term}</h2>
+          {g.items.map((p) => (
+            <article class="project panel">
+              <p class="meta">
+                {p.context}
+                {p.status && <span class="status">{p.status}</span>}
+              </p>
+              <h3>{p.title}</h3>
+              <p class="subtitle">{p.subtitle}</p>
+              <p>{p.description}</p>
+              <ul class="tags" aria-label="Tools">
+                {p.tools.map((t) => <li>{t}</li>)}
+              </ul>
+              {p.link && (
+                <p class="more">
+                  <a href={p.link} target="_blank" rel="noopener">View {p.title}</a>
+                </p>
+              )}
+            </article>
+          ))}
+        </div>
       ))
     }
   </div>
 </section>
 
 <style>
+  .term + .term {
+    margin-top: 56px;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+  }
+
   .project + .project {
     margin-top: 28px;
   }
@@ -35,6 +52,13 @@ import { projects } from '../data/profile';
   h3 {
     font-size: 1.5rem;
     margin-top: 2px;
+  }
+
+  /* Marks unfinished work so it is not read as a result. */
+  .status {
+    color: var(--leaf);
+    font-weight: 600;
+    margin-left: 10px;
   }
 
   .subtitle {
