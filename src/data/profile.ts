@@ -11,7 +11,7 @@ export const profile = {
   // Put your photo in public/images/ and write the file name here, e.g. 'images/photo.jpg'
   photo: 'images/photo.jpg',
   bio: [
-    'I am a master’s student in Artificial Intelligence at Chang Gung University and a research assistant at the university’s AI Center, where I fine-tune Qwen large language models.',
+    'I am a master’s student in Artificial Intelligence at Chang Gung University and was a research assistant at the university’s AI Center until November 2026, where I fine-tuned Qwen large language models.',
     'Before moving to Taiwan, I studied Informatics Engineering in Cirebon, Indonesia, and spent two and a half years keeping a university’s IT systems and academic data in order. I still enjoy building small web applications on the side.',
   ],
   interests: ['LLM fine-tuning', 'Medical AI', 'AIoT', 'Data preparation'],
@@ -35,10 +35,10 @@ export const education = [
 
 export const experience = [
   {
-    period: '2026 to present',
+    period: '2026 to Nov 2026',
     title: 'Research Assistant',
     place: 'AI Center, Chang Gung University',
-    detail: 'Fine-tune Qwen language models for AI Center research projects, run and monitor GPU training jobs, and document results for the team.',
+    detail: 'Fine-tuned Qwen language models for AI Center research projects, ran and monitored GPU training jobs, and documented results for the team.',
   },
   {
     period: 'Jan 2022 to Aug 2024',
@@ -65,15 +65,15 @@ export const extras = {
 export const research = {
   title: 'Fine-tuning Qwen Large Language Models',
   lab: 'AI Center, Chang Gung University',
-  period: '2026 to present',
+  period: '2026 to Nov 2026',
   role: 'Research Assistant',
   // Add specifics you are allowed to share: task/domain, model size, dataset, method (LoRA, full FT), results.
   summary:
-    'Adapting open Qwen language models to the needs of AI Center research projects through fine-tuning.',
+    'Adapted open Qwen language models to the needs of AI Center research projects through fine-tuning.',
   work: [
-    'Fine-tune Qwen models for research projects at the AI Center.',
-    'Run and monitor GPU training jobs.',
-    'Document training settings and results for the research team.',
+    'Fine-tuned Qwen models for research projects at the AI Center.',
+    'Ran and monitored GPU training jobs.',
+    'Documented training settings and results for the research team.',
   ],
   tools: ['Python', 'Qwen', 'GPU training'],
   link: '', // paper, poster, or lab page URL if one can be shared publicly
