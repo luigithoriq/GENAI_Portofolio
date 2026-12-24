@@ -118,6 +118,14 @@ export const projectGroups: {
     term: 'Semester 1, Spring 2026',
     items: [
       {
+        title: 'Image Generation with Latent Diffusion',
+        subtitle: 'Paper review and Stable Diffusion experiment',
+        context: 'Paper presentation, June 2026',
+        description:
+          'I reviewed the Latent Diffusion Models paper (CVPR 2022) and generated 13 images with Stable Diffusion v1.5 to see what the prompt, sampling steps, guidance scale, and seed each change. Going from 10 to 50 steps raised the time per image from 2.3 to 9.1 seconds on an RTX 4070. I judged image quality by eye, without a formal metric.',
+        tools: ['Stable Diffusion v1.5', 'Diffusers', 'PyTorch', 'Python'],
+      },
+      {
         title: 'MedTwin CareBot',
         subtitle: 'Medication adherence monitoring for elderly patients',
         context: 'Team project, AIoT',
